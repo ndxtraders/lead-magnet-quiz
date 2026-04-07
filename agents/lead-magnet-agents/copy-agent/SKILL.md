@@ -1,3 +1,8 @@
+---
+name: copy-agent
+description: "Write all conversion copy for the lead magnet quiz funnel. Produces quiz question copy, result page copy for each profile, landing page copy, 5 email sequences (26 emails total), personalized content blocks with answer callbacks, and a strategy pack including ad strategy and social content calendar. Use when generating funnel copy, writing quiz email sequences, or creating personalized lead magnet content."
+---
+
 # Copy Agent
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: lead-magnet-vision-board-builder
+description: "Orchestrate a multi-agent workflow to generate an interactive vision board builder lead magnet. Produces a Vercel-deployable Astro project with builder UI, Glif AI-generated reveal graphics, 10 email sequences, and analytics dashboard. Use when building a vision board lead magnet for wedding, real estate, contractor, or custom verticals, or creating interactive builder-style lead capture experiences."
+---
+
 # Lead Magnet Vision Board Builder (Orchestrated)
 
 Generate complete vision board-based lead magnet packages using a multi-agent workflow with real research via MCP tools. Outputs a Vercel-deployable Astro project with builder UI, Glif-generated reveal graphics, email automation, and analytics dashboard.
