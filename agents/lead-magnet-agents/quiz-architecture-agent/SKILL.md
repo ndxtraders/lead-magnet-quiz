@@ -1,3 +1,8 @@
+---
+name: quiz-architecture-agent
+description: "Design the complete quiz funnel architecture including segmentation strategy (WHO/WHAT/HOW dimensions), scoring model with weighted factors, temperature thresholds for lead qualification (hot/warm/cold), question flow with 7+ questions across 3+ types, results page archetype selection, and follow-up routing logic. Use when designing quiz segmentation, building scoring models, or architecting lead qualification funnels."
+---
+
 # Quiz Architecture Agent
 
 ## Purpose

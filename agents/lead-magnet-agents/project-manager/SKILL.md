@@ -1,3 +1,8 @@
+---
+name: project-manager-agent
+description: "Coordinate the multi-agent lead magnet development workflow. Validates inputs, checks website accessibility, guides users through each agent stage, validates outputs at gates, and packages final deliverables. Use when orchestrating a lead magnet build, validating agent outputs between stages, or tracking project status across the research-architecture-copy-build pipeline."
+---
+
 # Project Manager Agent
 
 ## Purpose

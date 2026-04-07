@@ -1,3 +1,8 @@
+---
+name: lead-magnet-quiz-generator
+description: "Orchestrate a multi-agent workflow to generate a complete quiz-based lead magnet funnel. Produces 14 implementation-ready files including a Vercel-deployable Astro quiz app, 26 personalized email sequences, analytics dashboard, and Remotion social ad video. Use when building a quiz funnel lead magnet for a business website, generating conversion-optimized quiz funnels, or creating lead capture quizzes with email automation."
+---
+
 # Lead Magnet Quiz Generator (Orchestrated)
 
 Generate complete quiz-based lead magnet packages using a multi-agent workflow with real research via MCP tools. Outputs 14 implementation-ready files.
